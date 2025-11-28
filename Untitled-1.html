@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Responsive Student Dashboard</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    display: flex;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 220px;
+    background: #2b3a55;
+    color: white;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.sidebar h2 {
+    text-align: center;
+}
+
+/* Main Content */
+.main {
+    flex: 1;
+    padding: 20px;
+    background: #f2f2f2;
+}
+
+.header {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    font-size: 18px;
+}
+
+/* Recent Activities */
+.activities {
+    margin-top: 20px;
+    background: white;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        flex-direction: column;
+    }
+    .sidebar {
+        width: 100%;
+        min-height: auto;
+        text-align: center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="sidebar">
+    <h2>Dashboard</h2>
+    <p>Home</p>
+    <p>Courses</p>
+    <p>Marks</p>
+    <p>Notifications</p>
+</div>
+
+<div class="main">
+    <div class="header">
+        <h2>Welcome, Student</h2>
+    </div>
+
+    <div class="cards">
+        <div class="card">Total Courses: 5</div>
+        <div class="card">Marks: 87%</div>
+        <div class="card">Notifications: 3</div>
+    </div>
+
+    <div class="activities">
+        <h3>Recent Activities</h3>
+        <ul>
+            <li>Assignment 1 Submitted</li>
+            <li>New Notification from Faculty</li>
+            <li>Course Material Updated</li>
+        </ul>
+    </div>
+</div>
+
+</body>
+</html>
